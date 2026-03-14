@@ -1,0 +1,38 @@
+.app { display: flex; flex-direction: column; height: 100vh; overflow: hidden; }
+
+.header {
+  padding: 20px 40px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  background: var(--surface);
+}
+
+.logo {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 22px;
+  letter-spacing: -0.5px;
+  color: var(--text);
+}
+.logo span { color: var(--accent); }
+
+.badge {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  background: rgba(255, 77, 0, 0.12);
+  color: var(--accent);
+  border: 1px solid rgba(255, 77, 0, 0.25);
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  flex: 1;
+  overflow: hidden;
+}
